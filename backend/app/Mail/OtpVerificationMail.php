@@ -24,7 +24,7 @@ class OtpVerificationMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'GlamAura Salon - Your Email Verification OTP',
+            subject: 'Mihi Saloon - Your Email Verification OTP',
         );
     }
 

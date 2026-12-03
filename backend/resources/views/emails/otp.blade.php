@@ -8,7 +8,7 @@
     <div style="max-width: 500px; margin: auto; background: #ffffff; padding: 30px; border-radius: 10px; border: 1px solid #fbcfe8;">
         <h2 style="color: #be185d; text-align: center;">Mihi Bridal & Beauty Salon</h2>
         <p style="color: #374151; font-size: 16px;">Hi <strong>{{ $userName }}</strong>,</p>
-        <p style="color: #374151; font-size: 15px;">Thank you for registering with GlamAura! Please use the verification code below to activate your account:</p>
+        <p style="color: #374151; font-size: 15px;">Thank you for registering with Mihi Bridal & Beauty Salon! Please use the verification code below to activate your account:</p>
         
         <div style="text-align: center; margin: 25px 0;">
             <span style="display: inline-block; background-color: #fce7f3; color: #be185d; font-size: 28px; font-weight: bold; letter-spacing: 6px; padding: 12px 24px; border-radius: 8px; border: 1px dashed #be185d;">

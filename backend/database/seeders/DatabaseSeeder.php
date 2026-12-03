@@ -15,7 +15,7 @@ class DatabaseSeeder extends Seeder
         // 1. Admin Account
         User::create([
             'name' => 'Salon Admin',
-            'email' => 'admin@glamaura.com',
+            'email' => 'admin@mihi.com',
             'phone' => '0771111111',
             'password' => Hash::make('Admin@123'),
             'role' => 'admin',
@@ -26,7 +26,7 @@ class DatabaseSeeder extends Seeder
         // 2. Cashier Account
         User::create([
             'name' => 'Nimali Cashier',
-            'email' => 'cashier@glamaura.com',
+            'email' => 'cashier@mihi.com',
             'phone' => '0772222222',
             'password' => Hash::make('Cashier@123'),
             'role' => 'cashier',
@@ -37,7 +37,7 @@ class DatabaseSeeder extends Seeder
         // 3. Staff Account (Bridal Artist)
         User::create([
             'name' => 'Kavindi Bridal Artist',
-            'email' => 'staff@glamaura.com',
+            'email' => 'staff@mihi.com',
             'phone' => '0773333333',
             'password' => Hash::make('Staff@123'),
             'role' => 'staff',
